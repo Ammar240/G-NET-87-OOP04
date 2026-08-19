@@ -40,6 +40,11 @@ internal class InternationalShipment : Shipment
         DestinationCountry = destinationCountry;
     }
 
+    public virtual void GenerateCustomReport()
+    {
+
+    }
+
     public override void PrintShipment()
     {
         base.PrintShipment();

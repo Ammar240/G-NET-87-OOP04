@@ -106,7 +106,7 @@ internal class Shipment
     
     public virtual void PrintShipment()
     {
-        
+        Console.WriteLine($"==== {this.GetType().Name} ====");
         Console.WriteLine($"""
             {"Tracking Code",-20} | {TrackingCode}
             {"Description",-20} | {Description}
